@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelo Canvas Urban Flow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="welcome-screen">
+    <h1>Proyecto Canvas</h1>
+    <p class="subtitle">Una presentación moderna y corporativa de nuestro proceso innovador, revelado paso a paso.</p>
+    <button class="btn btn-primary" onclick="startPresentation()">▶ Iniciar la Presentación</button>
+  </div>
+
+  <div class="container hidden" id="presentation-screen">
+    <h1>Proyecto Canvas</h1>
+    <p class="subtitle">Una presentación moderna y corporativa de nuestro proceso innovador, revelado paso a paso.</p>
+    <div class="grid">
+      <div class="card" id="step1">
+        <h3>Propuesta de Valor</h3>
+        <p>Se basa en ofrecer al cliente la posibilidad de crear su propia prenda única, donde puede elegir colores, estampados, frases o bordados que representen su personalidad. Buscamos brindar una experiencia de moda urbana personalizada, accesible y fácil de usar, permitiendo que cada persona exprese su estilo y creatividad a través de la ropa. Conecta la creatividad con la identidad personal y el estilo de vida de cada cliente, promoviendo la autenticidad en cada diseño. Además, trabajamos con una producción local que impulsa el emprendimiento y fomenta la sostenibilidad, aportando al desarrollo de la comunidad y al consumo responsable.</p>
+      </div>
+      <div class="card" id="step2">
+        <h3>Relaciones con Clientes</h3>
+        <p>En Urban Flow, la relación con los clientes se basa en la atención personalizada y la cercanía digital. A través de asesorías en línea, ya sea por chat o WhatsApp, se busca acompañar al usuario en todo el proceso de creación de su prenda, ofreciendo orientación en diseño, selección de materiales y opciones de personalización. Además, la marca fomenta una comunidad digital activa en redes sociales, donde se promueven concursos de diseño, participación creativa y espacios para que los clientes compartan sus ideas e inspiraciones. Esto no solo fortalece el vínculo entre la empresa y los consumidores, sino que también impulsa la creatividad colectiva y el sentido de pertenencia hacia la marca</p>
+      </div>
+      <div class="card" id="step3">
+        <h3>Segmentos de Cliente</h3>
+        <p>Nuestro publico objetivo son los jóvenes entre 15 y 30 años que buscan exclusividad y autencidad en su estilo. Nos enfocamos en amantes de la moda urbana y streetwear, quienes quieren la originalidad y tendencias actuales</p>
+      </div>
+      <div class="card" id="step4">
+        <h3> Canales</h3>
+        <p>Distribución directa e indirecta, esto ya que si alguna persona quiere adquirir nuestros servicios puede hacerlo directamente con nosotros o puede hacerlo por alguna empresa que sea intermediaria, tambien con anuncios en facebook, instagram y Tik Tok dando a conocer lo que hacemos.</p>
+      </div>
+      <div class="card" id="step5">
+        <h3> Actividades Clave</h3>
+        <p>Se centran en el desarrollo y mantenimiento de plataforma web, que facilita la personlificación y compra de prendas, además, lo llevamos a cabo el diseño exclusivo y la personalización de productos.</p>
+      </div>
+      <div class="card" id="step6">
+        <h3> Socios Clave</h3>
+        <p>Tiendas de ropa urbana, mercado libre, shein, koaj, falabella </p>
+      </div>
+      <div class="card" id="step7">
+        <h3> Recursos Clave</h3>
+        <p>Grafana, Python, Visual Studio, Excel, Pandas, diseñadores, Marketing</p>
+      </div>
+      <div class="card" id="step8">
+        <h3> Estructura de Costes</h3>
+        <p>Computadores, sillas, impresora, escritorio, tablet, licencia de software, servicios publicos, papeleria y suministros de oficina</p>
+      </div>
+      <div class="card" id="step9">
+        <h3> Fuentes de Ingreso</h3>
+        <p>Compra directa de prendas pesonalizadas, publicidad y patrocinio, recomendaciones</p>
+      </div>
+    </div>
+
+    <div class="footer-buttons">
+      <button class="btn btn-primary" onclick="nextStep()">➡ Siguiente Paso</button>
+      <button class="btn btn-secondary" onclick="restartPresentation()">⟳ Reiniciar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
